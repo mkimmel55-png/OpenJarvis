@@ -1632,8 +1632,10 @@ class SpeechConfig:
     # voice IDs are not portable between backends, so if voice output falls
     # back to a different backend that backend's own default voice is used.
     # Kokoro IDs: bm_george / bm_lewis (British male), bf_emma / bf_isabella
-    # (British female), af_* / am_* (American).
-    tts_backend: str = "kokoro"  # "kokoro", "openai_tts", "cartesia", "elevenlabs"
+    # (British female), af_* / am_* (American). Kokoro has no German voices;
+    # for German use tts_backend = "piper" with e.g. de_DE-thorsten-high.
+    # Backends: "kokoro", "piper", "openai_tts", "cartesia", "elevenlabs".
+    tts_backend: str = "kokoro"
     voice_id: str = "bm_george"
     voice_speed: float = 1.0
 
