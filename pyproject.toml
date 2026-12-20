@@ -136,6 +136,8 @@ voice = [
     "sounddevice>=0.5",  # play_wav / record_until_silence in speech/voice_io.py
     "numpy>=1.24",
 ]
+# Local TTS with German (and many other) voices. Bundles its own espeak-ng data.
+voice-piper = ["piper-tts>=1.3"]
 # Apple Foundation Models (on-device AFM 3). Needs an Apple Silicon Mac on
 # macOS 26+ with Apple Intelligence enabled. The SDK compiles Swift bindings
 # at install time, so a full Xcode is required -- Command Line Tools alone
